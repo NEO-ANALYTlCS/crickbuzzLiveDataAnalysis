@@ -1,0 +1,7 @@
+streamlit
+SQLAlchemy
+psycopg2-binary
+pandas
+requests
+python-dotenv
+alembic
